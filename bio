@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Resume - Start Bootstrap Theme</title>
+        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+            <a class="navbar-brand js-scroll-trigger" href="#page-top">
+                <span class="d-block d-lg-none">Alex Almeida</span>
+                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/me.jpg" alt="Mi Foto" />
+</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#acerca de mi">acerca de mi</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#Familia">Familia</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#Infancia y Educacion">Infancia y Educacion</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#Planes a Futuro">Planes a Futuro</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#Pasatiempos">Pasatiempos</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#conclusión">conclusión</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- Page Content-->
+        <div class="container-fluid p-0">
+            <!-- About-->
+            <section class="resume-section" id="acerca de mi">
+                <div class="resume-section-content">
+                    <h1 class="mb-0">
+                        ALMEIDA
+                        <span class="text-primary">ARIAS</span>
+                    </h1>
+                    <div class="subheading mb-5">
+                        ALEX ALEJANDRO
+                        <a href="mailto:3ro A informática">3ro A informática</a>
+                    </div>
+                    <p class="lead mb-5">Mi nombre es Alex Alejandro Almeida Arias tengo 17 años, nací el 22 de
+febrero del 2008 en una clínica en Buena Fe, he estudiado desde 8vo año hasta el 3er año de bachillerato en la
+Unidad Educativa Municipal Ciudad de Quevedo y soy el tercero de 4 hermanos</p>
+                   
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Experience-->
+            <section class="resume-section" id="Familia">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Familia</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Mamá</h3>
+                            <div class="subheading mb-3">Johanna Arias Aviles</div>
+                            <p>Mi Mamá es una mujer muy trabajadora. Ella viajo a EE.UU. para mejores oportunidades de trabajo y se encuentra alla para darnos a mi y a mis hermanos un mejor futuro.Tiene 34 años y es alguien muy sociable, de caracter fuerte y muy responsable.</p>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary"></span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Papá</h3>
+                            <div class="subheading mb-3">Santo Antenor</div>
+                            <p> Mi padre es alguien que al igual que mi madre es una persona muy trabajadora y responsable y de caracter fuerte. Alguien muy puntual, que le gusta que todo este bien siempre y que se preocupa por todo nosotros. </p>                    </div>
+                        <div class="flex-shrink-0"><span class="text-primary"></span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Hermanos</h3>
+                            <div class="subheading mb-3">Selena Barco Arias, Norma Barco Arias, Suriel Almeida Arias </div>
+                            <p>Mi hermana mayor (Norma) una chica con un cierto porcentaje de discapacidad pero algo que no le ha influido en su vida y actualmente tiene 21 años y estudia en una universidad. Mi otra hermana mayor (Selena) tiene 19 años y al igual que mi otra hermana esta en la universidad. Y mi hermano menor (Suriel) tiene 7 años y es un chico sociales y imperactivo que estudia en la escula "17 de mayo". </p>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary"></span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Mascotas</h3>
+                            <div class="subheading mb-3">un perro y 6 gatos</div>
+                            <p>en mi casa tenemos 6 gatos y un perro, el perro jasqui aunque muy querido tambien es bastante energetico y travieso, de los 6 gatos, mi gata la mayor es la mas querida y es la madre de los otros 5 aunque de diferentes edades pero bastantes cariñosos.</p>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary"></span></div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Education-->
+            <section class="resume-section" id="Infancia y Educacion">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Infancia y Educacion</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Infancia</h3>
+                            <div class="subheading mb-3">mi niñez</div>
+                            <div>En mi niñez solía salir a la calle a
+jugar indor con amigos durante las tardes hasta que oscurecía, solía ir a la
+iglesia seguido junto a mi padre, también íbamos de viaje siempre a cuidades
+más que todo como Guayaquil o Guayas e incluso Quito, visitaba mucho a mis
+familiares de parte de mi madre como tíos, tías abuelos, abuelas y primos, con
+estos últimos era bastante unido pasábamos muchas tardes juntos jugando y
+haciéndonos bromas y la pasábamos muy bien.</div>
+                            <p></p>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary"></span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Educación</h3>
+                            <div class="subheading mb-3">mi estudios</div>
+                            <p>Mi experiencia en el colegio “Unidad Educativa Municipal Cuidad
+de Quevedo” especialmente en mi época desde 1ro de Bachillerato pues
+normalmente para mi es algo totalmente inolvidable las amistades tanto
+de hombres y mujeres, las diferentes asignaturas que en serio realmente he
+aprendido mucho como Ingles, Lengua y Literatura, Química,
+Emprendimiento y Gestión y las asignaturas que tiene que ver con la
+informática como Programación y Base de Datos, Diseño Web entre otras
+son asignaturas en las que realmente he aprendido y me ayudaran mucho en
+mi futuro. Obviamente al principio me costó adaptarme un poco por varias
+cosas como el aumento de materias ya que en básico o décimo año eran
+menos materias y pues obvio más fácil también los docentes o profesores
+eran diferente y en su manera de enseñanza es diferente pero poco a poco
+me iba a acostumbrar. También hice muchas amistades buenas que
+cambiaron la forma en qué veía la vida, trabaje he hice tareas que jamás
+había hecho como proyectos, exposiciones más complejas, trabajos
+grupales donde cada uno de nosotros del grupo tiene que aportar y
+obviamente tenía que hacer más esfuerzo y tiempo en bachillerato y tener
+mucha más creatividad.
+En el segundo año de bachillerato a diferencia del primero es incluso
+algo más complejos que el primer año las materias que mencione ya se
+veían temas más complejos o los mismos temas que vimos en el primer
+año, pero ahora indagando más en el tema o con ejemplos más difíciles. El
+primer año de bachillerato es como una introducción de todo y el
+segundo año es más serio y difícil ya se habla de cosas como proyectos más
+grandes más materias y todo eso. Hay nuevas materias con temas nuevos e
+interesantes, más amistades mejore mi relación con todos mis compañeros
+incluido profesores. Y por último el tercer año de bachillerato el último año
+
+y el más importante, un año tanto importante como un año triste ya que es
+el último compartiendo la hermosa experiencia como lo es el colegio en
+este abarca muchas cosas interesantes como importantes las pasantías lo
+cual es importante para ir teniendo una experiencia laboral, los diferentes
+proyectos y el más importante el proyecto de grado también otras cosas
+como el juramento de bandera y el evento más importante de todos la
+Graduación donde todos los compañeros se despiden y se gradúan del
+colegio.</p>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary"></span></div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Skills-->
+            <section class="resume-section" id="Planes a Futuro">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Planes a Futuro</h2>
+                    <div class="subheading mb-3">Mis futuras metas </div>
+                   
+                    </ul>
+                    <div class="subheading mb-3"></div>
+                    <ul class="fa-ul mb-0">
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            Terminar y graduarme del colegio con las mejores notas
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            Estudiar en la universidad una carrera de mi gusto
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            En un futuro encontrar un buen trabajo de una buena paga
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            Independizarme y difrutar 
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Interests-->
+            <section class="resume-section" id="Pasatiempos">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Pasatiempos</h2>
+                    <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            DORMIR EN LAS TARDES
+                        </li>
+                    <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            ESCUCHAR MUSICA
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            VER VIDEOS-DOCUMENTALES EN YOUTUBE O TIK TOK
+
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-check"></i></span>
+                            SALIR A CAMINAR O DIFRUTAR 
+                        </li>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Awards-->
+            <section class="resume-section" id="conclusión">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">conclusión</h2>
+                    <ul class="fa-ul mb-0">
+                        <li>
+                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
+                            Espero y las cosas salgan bien de acuerdo a mis sueños se cumplan como me lo he propuesto, que a pesar de que muchas cosas puedan cambiar en el futuro al menos espero todavia tener a mi familia con salud porque eso es lo mas importante a mi parecer.
+                       
+                    </ul>
+                </div>
+            </section>
+        </div>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
